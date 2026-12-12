@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "AcidentesBH"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "fd9cfd16-7d28-4c20-8469-c51dea7d9237"
+  }
+}

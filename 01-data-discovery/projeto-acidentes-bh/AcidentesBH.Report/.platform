@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "AcidentesBH"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "e89cfd41-07f1-479c-9fbf-b0ca490fe366"
+  }
+}

@@ -11,7 +11,7 @@ Sou engenheiro civil em transição para **Dados & IA**, com interesse especial 
 
 | # | Disciplina | Status | Pasta |
 |---|---|---|---|
-| 01 | Data Discovery e Analytics | 🟡 Em andamento | — |
+| 01 | Data Discovery e Analytics | 🟡 Em andamento | [01-data-discovery](01-data-discovery/) |
 | 02 | Estatística Geral – Teoria e Aplicações | ⚪ A cursar | — |
 | 03 | Cultura e Práticas DataOps e MLOps | ⚪ A cursar | — |
 | 04 | Python para Ciência de Dados | ⚪ A cursar | — |
